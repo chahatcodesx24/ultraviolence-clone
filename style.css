@@ -1,0 +1,11 @@
+body{
+    background-color: #f2ebe2;
+}
+.image-container {
+position: relative;
+}
+.image-text {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+}
