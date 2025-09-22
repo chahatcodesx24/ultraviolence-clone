@@ -1,5 +1,13 @@
-body{
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+body {
     background-color: #f2ebe2;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
 }
 .image-container {
 position: relative;
@@ -8,4 +16,16 @@ position: relative;
     position: absolute;
     bottom: 30px;
     left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 2em;
+}
+.poster-container {
+max-width: 80%;
+max-height: 80vh;
+margin-top: 50px;
+}
+img {
+    width: 100%;
+    height: auto;
 }
