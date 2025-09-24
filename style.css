@@ -4,10 +4,11 @@ html, body {
   height: 100%;
 }
 body {
-    background-color: #f2ebe2;
+    background-color: black;
     display: flex;
     justify-content: center;
-    overflow: hidden;
+    flex-direction: column;
+    align-items: center;
 }
 .image-container {
 position: relative;
@@ -21,12 +22,14 @@ position: relative;
     font-family: Oswald;
     width: 100%;
     text-align: center;
-    letter-spacing: 0.4rem;
+    letter-spacing: 0.5rem;
     box-sizing: border-box;
 }
 .poster-container {
-max-width: 80%;
-margin-top: 50px;
+width: 28vw;
+margin-top: 9rem;
+margin-bottom: 2rem;
+background-color: #f2ebe2;
 }
 img {
     width: 100%;
@@ -34,8 +37,15 @@ img {
 }
 h1 {
 margin: 0.1rem 0 0 0;
+font-family: Oswald;
 }
 .year{
     font-size: 1.5rem;
     font-weight: normal;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 0.3rem;
+    font-family: Oswald;
 }
