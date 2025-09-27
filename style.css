@@ -9,6 +9,7 @@ body {
     justify-content: center;
     flex-direction: column;
     align-items: center;
+    padding-bottom: 8.6rem;
 }
 .image-container {
 position: relative;
@@ -28,8 +29,9 @@ position: relative;
 .poster-container {
 width: 28vw;
 margin-top: 9rem;
-margin-bottom: 2rem;
+margin-bottom: 0.5rem;
 background-color: #f2ebe2;
+padding: 1.9rem 1.9rem 0.5rem 1.9rem;
 }
 img {
     width: 100%;
@@ -46,6 +48,6 @@ font-family: Oswald;
 ul {
     list-style-type: none;
     padding: 0;
-    margin-top: 0.3rem;
+    margin: 0.1rem 0.2rem 1rem 0;
     font-family: Oswald;
 }
